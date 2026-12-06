@@ -1,0 +1,3 @@
+<table class="kop"><tr><td style="width:27mm">@if ($logo)<img src="{{ $logo }}" style="max-width:27mm;max-height:25mm">@endif</td>
+    <td style="text-align:center">@foreach (array_filter(explode("\n", $cap['instansi'])) as $b)<div style="font-size:12pt">{{ mb_strtoupper(trim($b)) }}</div>@endforeach
+        <div style="font-size:16pt;font-weight:bold">{{ mb_strtoupper($cap['sekolah']) }}</div><div style="font-size:9.5pt">{{ $cap['alamat'] }} {{ $cap['npsn'] ? 'NPSN '.$cap['npsn'] : '' }}</div><div style="font-size:9.5pt">{{ $cap['kontak'] }}</div></td><td style="width:27mm"></td></tr></table>
